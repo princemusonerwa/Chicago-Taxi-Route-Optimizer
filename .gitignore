@@ -1,0 +1,11 @@
+# Data files
+*.csv
+*.parquet
+*.geojson
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
